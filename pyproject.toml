@@ -1,12 +1,12 @@
 [project]
 name = "graphxlib"
-version = "0.1.0"
+version = "0.2.0"
 description = "Graph algorithms toolbox: BFS, Dijkstra, Bellman-Ford, Floyd-Warshall, MST, topological sort."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-    { name = "Your Name", email = "you@example.com" },
+    { name = "Limitless", email = "doubledragon362@foxmail.com" },
 ]
 keywords = ["graph", "algorithms", "shortest-path", "mst"]
 classifiers = [
